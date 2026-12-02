@@ -12,7 +12,7 @@ const SHOWS = [
   {name:"Splinter Cell: Deathwatch",             status:"ongoing",  aired:1, next:"S2 · 2026", recheck:"2026-11-27", imdbId:"tt12809802"},
   {name:"Alien: Earth",                          status:"ongoing",  aired:1, next:"S2 · est. 2027", recheck:"2026-11-27", imdbId:"tt13623632"},
   {name:"The Paper",                             status:"ongoing",  aired:2, next:null, recheck:"2026-11-27", imdbId:"tt32159809"},
-  {name:"The Studio",                            status:"ongoing",  aired:1, next:"S2 · est. Mar 2027", recheck:"2026-11-27", imdbId:"tt23649128"},
+  {name:"The Studio",                            status:"ongoing",  aired:1, next:"S2 · 17 Mar 2027", imdbId:"tt23649128"},
   {name:"Dexter: Resurrection",                  status:"ongoing",  aired:2, next:null, recheck:"2026-11-27", airing:"S2 · Fridays", airingUntil:"2027-01-01", imdbId:"tt33043892"},
   {name:"MobLand",                               status:"ongoing",  aired:2, next:"S3 · renewed, date TBA", recheck:"2026-11-27", imdbId:"tt31510819"},
   {name:"Dune: Prophecy",                        status:"ongoing",  aired:1, next:"S2 · est. 2027", recheck:"2026-11-27", imdbId:"tt10466872"},
