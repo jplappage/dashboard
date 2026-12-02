@@ -115,10 +115,9 @@ const FILMS = [
     slug: 'digger-2026',
     imdbRating: 7.5,
     poster: 'https://a.ltrbxd.com/resized/film-poster/1/1/3/2/6/8/8/1132688-digger-2026-0-600-0-900-crop.jpg?v=81ec883a95',
-    vodDate: '2026-12-01',
-    platform: null,
-    estimated: true,
-    note: 'Est. — cinemas 2 Oct 2026 (Warner Bros · Iñárritu / Tom Cruise) · still no pre-order or digital date on 22 Nov · WhenToStream 11/20 pushed its estimate to late Nov / early Dec 2026, Tuesday drop',
+    vodDate: '2026-12-29',
+    platform: 'Digital',
+    estimated: false,
     runtime: 129,
   },
   {
