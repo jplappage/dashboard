@@ -27,7 +27,7 @@ const SHOWS = [
   {name:"Ted",                                   status:"finished", aired:2, imdbId:"tt14824792"},
   {name:"Tires",                                 status:"ongoing",  aired:3, next:"S4 · est. late 2027", recheck:"2026-11-27", imdbId:"tt31491435"},
   {name:"The Boys",                              status:"finished", aired:5, next:null, imdbId:"tt1190634"},
-  {name:"Vought Rising",                         status:"ongoing",  aired:0, next:"S1 · est. early 2027", recheck:"2026-11-27", poster:"Images/vought-rising-poster.avif", imdbId:"tt33041431"},
+  {name:"Vought Rising",                         status:"ongoing",  aired:0, next:"S1 · 3 Mar 2027", poster:"Images/vought-rising-poster.avif", imdbId:"tt33041431"},
   {name:"Alley Cats",                            status:"ongoing",  aired:1, next:null, recheck:"2026-11-27", imdbId:"tt38264832"},
   {name:"Stranger Things: Tales from '85",       status:"ongoing",  aired:2, next:null, recheck:"2026-11-27", imdbId:"tt27486290"},
   {name:"Welcome to Wrexham",                    status:"ongoing",  aired:5, next:"S6 · est. May 2027", recheck:"2026-11-27", imdbId:"tt14674086"},
