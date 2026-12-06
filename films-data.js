@@ -151,9 +151,8 @@ const FILMS = [
     imdbRating: 8,
     poster: 'https://a.ltrbxd.com/resized/film-poster/1/1/7/0/2/2/8/1170228-i-play-rocky-0-600-0-900-crop.jpg?v=d568ec1f72',
     vodDate: '2026-12-15',
-    platform: null,
-    estimated: true,
-    note: 'Est. — cinemas 11 Nov 2026 UK / US limited 6 Nov, wide 20 Nov (Amazon MGM) · pre-order now open · WhenToStream 11/20 moved its estimate up to mid Dec 2026, Tuesday drop',
+    platform: 'Digital',
+    estimated: false,
     runtime: 128,
   },
   {
