@@ -73,6 +73,9 @@
   .hide { display: none !important; }
   .np-year { opacity: 0.7; }
 
+  /* Clock: shown in the top strip during the poster rotation, hidden while something's playing */
+  #clock { --band: max(calc((100 * var(--sh) - 150 * var(--sw)) / 2), calc(12 * var(--sw))); position: absolute; z-index: 3; left: 0; right: 0; top: 0; height: var(--band); display: flex; align-items: center; justify-content: center; font-family: "Righteous", sans-serif; font-size: calc(var(--band) * 0.42); letter-spacing: 0.06em; color: rgba(255,255,255,0.88); font-variant-numeric: tabular-nums; text-shadow: 0 calc(0.3 * var(--sw)) calc(1.5 * var(--sw)) rgba(0,0,0,0.7); pointer-events: none; transition: opacity 1.2s ease; }
+  .playing-mode #clock { opacity: 0; }
   /* Fallback card if there's no image at all */
   .card {
     position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
@@ -132,6 +135,7 @@
   </div>
 </div>
 <div id="dim"></div>
+<div id="clock"></div>
 </div><!-- /stage -->
 
 <!-- Your watchlist (from the Watchlist v4 dashboard) and its text-free posters -->
@@ -546,6 +550,11 @@
       startRotation();
     }
   }
+
+
+  // Clock (24-hour), updated every 15 seconds
+  const tickClock = () => { const d = new Date(); $("clock").textContent = String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0"); };
+  tickClock(); setInterval(tickClock, 15 * 1000);
 
   // Full screen: browsers only allow it after a button press, so the first press of the
   // remote's middle (select) button — or a click — switches the page to full screen.
