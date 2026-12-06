@@ -136,8 +136,8 @@ Pick the first poster at least 1400px wide (else the first one). **New shows too
 Scrape it from the film's Letterboxd page and store as `runtime: <minutes>` (integer). Do all queued slugs in one batched `javascript_tool` fetch loop on a letterboxd.com tab (same-origin). **Gotcha:** the raw HTML has the value as `95&nbsp;mins`, so a plain `\s` regex misses it — parse the response into a DOM first so the entity decodes, then read the footer text:
 ```js
 const doc = new DOMParser().parseFromString(html, 'text/html');
-const txt = (doc.querySelector('.text-footer, p.text-link') || doc.body).textContent;
-const m = txt.match(/(\d+)\s*mins?/);   // m[1] = minutes
+// (6 Dec 2026) Letterboxd now puts it in <div class="duration">95&nbsp;mins</div> — the old footer selector returns nothing.
+const m = html.match(/class="duration">(\d+)&nbsp;mins/);   // m[1] = minutes
 ```
 Found = set `runtime: <minutes>`. Not listed yet (common for unreleased films) = leave absent; the badge just doesn't render until a later refresh fills it. The films-watchlist card shows this as a runtime badge (e.g. `1h 35m`) top-left of the poster.
 
