@@ -8,6 +8,12 @@
 // ═══════════════════════════════════════════════════════════════════════════
 
 const WATCHLIST_POSTERS = {
+  'ray-gunn': { tmdb: 940009, poster: 'sUZpC2Qdq0Ur97SckoYlMBnVQus.jpg' },
+  'the-debut-2026': { tmdb: 1391239, poster: 'g6GOUMB8SYhEfAo6UAtqvT8q1du.jpg' },
+  'werwulf': { tmdb: 1421903, poster: 'buBaxAHFTe9f0Xh3zR0mhCBSOPf.jpg' },
+  'dune-part-three': { tmdb: 1170608, poster: 'yIAoByQ7743ZFnnBN76W99YH6h2.jpg' },
+  'avengers-doomsday': { tmdb: 1003596, poster: 'sKtKn660vapCgngdjj1f3mPZbnQ.jpg' },
+  'violent-night-2': { tmdb: 1078446, poster: 'cIyZfwZvjeXWsikxfDdDusDnGAC.jpg' },
   'ramayana-rise-of-a-legend': { tmdb: 656908, poster: 'lgJgvYYb3Em45CgDveojRrkMuQp.jpg' },
   'a-story-of-derry': { tmdb: 1813355, poster: 'qCGWDJg1Y9qXfW1F55BNPNvOyjW.jpg' },
   'the-weight-2026': { tmdb: 1433583, poster: 'qvq82aNmGD4fyE9kK1YJV91sC7K.jpg' },
