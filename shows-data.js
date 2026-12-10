@@ -7,7 +7,7 @@ const SHOWS = [
   // ONGOING — next: upcoming season label (null = none confirmed)
   {name:"The Last of Us",                        status:"ongoing",  aired:2, next:"S3 · 2027", recheck:"2026-12-11", imdbId:"tt3581920"},
   {name:"Monarch: Legacy of Monsters",           status:"ongoing",  aired:2, next:"S3 · unannounced", recheck:"2026-12-11", imdbId:"tt17220216"},
-  {name:"A Knight of the Seven Kingdoms",        status:"ongoing",  aired:1, next:"S2 · est. early 2027", recheck:"2026-12-11", imdbId:"tt27497448"},
+  {name:"A Knight of the Seven Kingdoms",        status:"ongoing",  aired:1, next:"S2 · 21 Feb 2027", imdbId:"tt27497448"},
   {name:"It: Welcome to Derry",                  status:"ongoing",  aired:1, next:"S2 · est. late 2027", recheck:"2026-12-11", imdbId:"tt19244304"},
   {name:"Splinter Cell: Deathwatch",             status:"ongoing",  aired:1, next:"S2 · renewed, date TBA", recheck:"2026-12-11", imdbId:"tt12809802"},
   {name:"Alien: Earth",                          status:"ongoing",  aired:1, next:"S2 · est. 2027", recheck:"2026-12-11", imdbId:"tt13623632"},
