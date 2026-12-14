@@ -3,7 +3,7 @@
 // Loaded by watchlist-dashboard.html and read by generate_ics.py.
 // During a refresh, edit THIS file only — not the HTML, not the python script.
 // (Saving this file also triggers an automatic watchlist.ics rebuild on GitHub.)
-// Last full refresh: 6 Dec 2026
+// Last full refresh: 14 Dec 2026
 // ═══════════════════════════════════════════════════════════════════════════
 
 const FILMS = [
@@ -41,18 +41,6 @@ const FILMS = [
     platform: 'Digital',
     estimated: false,
     runtime: 105,
-  },
-  {
-    title: 'You Can See Everything',
-    year: 2026,
-    slug: 'you-can-see-everything',
-    plexSlug: 'you-can-see-everything-2026',
-    imdbRating: 9,
-    poster: 'https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74',
-    vodDate: '2026-11-24',
-    platform: 'Digital',
-    estimated: false,
-    runtime: 175,
   },
   {
     title: 'Blade Runner 2099',
@@ -99,17 +87,6 @@ const FILMS = [
     runtime: 117,
   },
   {
-    title: 'Clayface',
-    year: 2026,
-    slug: 'clayface',
-    imdbRating: 7.5,
-    poster: 'https://a.ltrbxd.com/resized/film-poster/1/2/8/4/6/3/6/1284636-clayface-0-600-0-900-crop.jpg?v=eb305849d5',
-    vodDate: '2026-12-08',
-    platform: 'Digital',
-    estimated: false,
-    runtime: 108,
-  },
-  {
     title: 'Wildwood',
     year: 2026,
     slug: 'wildwood-2026',
@@ -130,19 +107,6 @@ const FILMS = [
     platform: 'Digital',
     estimated: false,
     runtime: 122,
-  },
-  {
-    title: 'The Debut',
-    year: 2026,
-    slug: 'the-debut-2026',
-    imdbRating: 7.8,
-    poster: 'https://a.ltrbxd.com/resized/film-poster/1/2/7/5/4/9/7/1275497-the-debut-2026-0-600-0-900-crop.jpg?v=76be53a57f',
-    vodDate: '2026-12-11',
-    platform: null,
-    cinema: true,
-    estimated: true,
-    note: 'Cinema release 11 Dec 2026 US limited (A24), wide 25 Dec · UK 15 Jan 2027 (Lionsgate) · digital TBA',
-    runtime: 105,
   },
   {
     title: 'I Play Rocky',
@@ -214,7 +178,7 @@ const FILMS = [
     vodDate: '2026-12-22',
     platform: null,
     estimated: true,
-    note: 'Est. — cinemas 6 Nov 2026 UK / 5 Nov US & India (Sony Pictures Releasing outside India) + ~45-day Sony window · streaming on JioHotstar in India after its cinema run · UK digital TBA · Tuesday drop',
+    note: 'Est. — cinemas 6 Nov 2026 UK / 5 Nov US & India (Sony Pictures Releasing outside India) + ~45-day Sony window · extended cut streams on JioHotstar in India from 17 Dec 2026 · UK digital TBA · Tuesday drop',
     runtime: 197,
   },
   {
@@ -339,6 +303,18 @@ const FILMS = [
     runtime: 135,
   },
   {
+    title: 'The Debut',
+    year: 2026,
+    slug: 'the-debut-2026',
+    imdbRating: 7.8,
+    poster: 'https://a.ltrbxd.com/resized/film-poster/1/2/7/5/4/9/7/1275497-the-debut-2026-0-600-0-900-crop.jpg?v=76be53a57f',
+    vodDate: '2027-01-26',
+    platform: null,
+    estimated: true,
+    note: 'Est. — US limited cinemas 11 Dec 2026, nationwide 25 Dec (A24) · UK 15 Jan 2027 (Lionsgate) · WhenToStream 12/11 expects PVOD ~a month after the Christmas expansion (late Jan 2027), Tuesday drop',
+    runtime: 105,
+  },
+  {
     title: 'Hexed',
     year: 2026,
     slug: 'hexed-2026',
@@ -429,4 +405,5 @@ const WATCHED = [
   { title: 'Heart of the Beast', vodDate: '2026-11-08', imdbRating: 7.3 },
   { title: 'Other Mommy', vodDate: '2026-11-10', imdbRating: 5.5 },
   { title: 'Steps', vodDate: '2026-11-20', imdbRating: 6.8 },
+  { title: 'Clayface', vodDate: '2026-12-08', imdbRating: 7.5 },
 ];

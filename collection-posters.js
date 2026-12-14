@@ -200,4 +200,5 @@ const COLLECTION_POSTERS = [
   { slug: "how-to-make-millions-before-grandma-dies", title: "How to Make Millions Before Grandma Dies", year: 2024, tmdb: 1103621, poster: "rwmnAVOUoMRD2kGTWluY74Rre6I.jpg" }, // moved from favourites at JP's request, 22 Nov 2026
   { slug: "the-voice-of-hind-rajab", title: "The Voice of Hind Rajab", year: 2025, tmdb: 1480382, poster: "q7M8kQB46T11vmDMD6E239jsqTz.jpg" }, // moved from favourites at JP's request, 22 Nov 2026
   { slug: "steps-2026", title: "Steps", year: 2026, tmdb: 1595124, poster: "idfbOZ6QBziR6suqFGIMJsSk3lV.jpg" }, // watchlist archive, watched 22 Nov 2026, 3★
+  { slug: "clayface", title: "Clayface", year: 2026, tmdb: 1400940, poster: "N02mrzHOb7ZUiLQiZ1rZgZhOFx.jpg" }, // watchlist archive, watched 8 Dec 2026, 4★
 ];
