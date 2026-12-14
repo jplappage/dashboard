@@ -225,9 +225,8 @@ const FILMS = [
     imdbRating: 8.2,
     poster: 'https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d',
     vodDate: '2026-12-22',
-    platform: null,
-    estimated: true,
-    note: 'Est. — US limited cinemas 6 Nov 2026 (A24 · Jordan Firstman), nationwide over Thanksgiving weekend · UK cinema date TBC · WhenToStream 11/13 expects PVOD late Dec 2026, Tuesday drop',
+    platform: 'Digital',
+    estimated: false,
     runtime: 122,
   },
   {
