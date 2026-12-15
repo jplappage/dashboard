@@ -3,7 +3,7 @@
 // Loaded by watchlist-dashboard.html and read by generate_ics.py.
 // During a refresh, edit THIS file only — not the HTML, not the python script.
 // (Saving this file also triggers an automatic watchlist.ics rebuild on GitHub.)
-// Last full refresh: 14 Dec 2026
+// Last full refresh: 15 Dec 2026
 // ═══════════════════════════════════════════════════════════════════════════
 
 const FILMS = [
@@ -52,17 +52,6 @@ const FILMS = [
     estimated: false,
     imdbRating: 6.3,
     runtime: 459,
-  },
-  {
-    title: 'Street Fighter',
-    year: 2026,
-    slug: 'street-fighter-2026',
-    imdbRating: 6.1,
-    poster: 'https://a.ltrbxd.com/resized/film-poster/1/0/4/0/2/9/0/1040290-street-fighter-2026-0-600-0-900-crop.jpg?v=5cc9002644',
-    vodDate: '2026-12-01',
-    platform: 'Digital',
-    estimated: false,
-    runtime: 125,
   },
   {
     title: 'Whalefall',
@@ -406,4 +395,6 @@ const WATCHED = [
   { title: 'Other Mommy', vodDate: '2026-11-10', imdbRating: 5.5 },
   { title: 'Steps', vodDate: '2026-11-20', imdbRating: 6.8 },
   { title: 'Clayface', vodDate: '2026-12-08', imdbRating: 7.5 },
+  { title: 'You Can See Everything', vodDate: '2026-11-24', imdbRating: 9 },
+  { title: 'Street Fighter', vodDate: '2026-12-01', imdbRating: 6.1 },
 ];

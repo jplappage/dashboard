@@ -201,4 +201,6 @@ const COLLECTION_POSTERS = [
   { slug: "the-voice-of-hind-rajab", title: "The Voice of Hind Rajab", year: 2025, tmdb: 1480382, poster: "q7M8kQB46T11vmDMD6E239jsqTz.jpg" }, // moved from favourites at JP's request, 22 Nov 2026
   { slug: "steps-2026", title: "Steps", year: 2026, tmdb: 1595124, poster: "idfbOZ6QBziR6suqFGIMJsSk3lV.jpg" }, // watchlist archive, watched 22 Nov 2026, 3★
   { slug: "clayface", title: "Clayface", year: 2026, tmdb: 1400940, poster: "N02mrzHOb7ZUiLQiZ1rZgZhOFx.jpg" }, // watchlist archive, watched 8 Dec 2026, 4★
+  { slug: "you-can-see-everything", title: "You Can See Everything", year: 2026, tmdb: 1765072, poster: "gH5580ALwx5aEVjl2gYr58RE6Af.jpg" }, // watchlist archive, watched 14 Dec 2026, 3★
+  { slug: "street-fighter-2026", title: "Street Fighter", year: 2026, tmdb: 1153576, poster: "mjdWojP3rMpu83Idxp1KSa9mFKY.jpg" }, // watchlist archive, watched 15 Dec 2026, 2.5★
 ];
