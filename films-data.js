@@ -252,9 +252,8 @@ const FILMS = [
     imdbRating: 7,
     poster: 'https://a.ltrbxd.com/resized/film-poster/1/4/4/0/0/5/2/1440052-ebenezer-2026-0-600-0-900-crop.jpg?v=f9a47d0baf',
     vodDate: '2026-12-29',
-    platform: null,
-    estimated: true,
-    note: 'Est. — cinemas 13 Nov 2026 UK & US (Paramount) · pre-order now open (WhenToStream 11/20 expects post-Christmas PVOD) · ~45-day window, Tuesday drop',
+    platform: 'Digital',
+    estimated: false,
     runtime: 115,
   },
   {
