@@ -3,7 +3,7 @@
 // Loaded by watchlist-dashboard.html and read by generate_ics.py.
 // During a refresh, edit THIS file only — not the HTML, not the python script.
 // (Saving this file also triggers an automatic watchlist.ics rebuild on GitHub.)
-// Last full refresh: 15 Dec 2026
+// Last full refresh: 20 Dec 2026
 // ═══════════════════════════════════════════════════════════════════════════
 
 const FILMS = [
@@ -121,6 +121,7 @@ const FILMS = [
     runtime: 120,
   },
   {
+<<<<<<< HEAD
     title: 'Dune: Part Three',
     year: 2026,
     slug: 'dune-part-three',
@@ -161,6 +162,8 @@ const FILMS = [
     runtime: 158,
   },
   {
+=======
+>>>>>>> 58afab3 (update 20/12/2026 21:36:43.43)
     title: 'Ramayana: Rise of a Legend',
     year: 2026,
     slug: 'ramayana-rise-of-a-legend',
@@ -255,6 +258,22 @@ const FILMS = [
     platform: 'Digital',
     estimated: false,
     runtime: 115,
+<<<<<<< HEAD
+=======
+  },
+  {
+    title: 'The Hunger Games: Sunrise on the Reaping',
+    year: 2026,
+    slug: 'the-hunger-games-sunrise-on-the-reaping',
+    plexSlug: 'the-hunger-games-sunrise-on-the-reaping-2026',
+    imdbRating: 7.6,
+    poster: 'https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-600-0-900-crop.jpg?v=91001efc76',
+    vodDate: '2026-12-29',
+    platform: null,
+    estimated: true,
+    note: 'Est. — cinemas 20 Nov 2026 UK & US (Lionsgate) · pre-order open · WhenToStream 12/18 still expects PVOD late Dec 2026 · DVDsReleaseDates lists 29 Dec digital (unconfirmed) · Tuesday drop',
+    runtime: 158,
+>>>>>>> 58afab3 (update 20/12/2026 21:36:43.43)
   },
   {
     title: 'Wild Horse Nine',
@@ -398,4 +417,6 @@ const WATCHED = [
   { title: 'Clayface', vodDate: '2026-12-08', imdbRating: 7.5 },
   { title: 'You Can See Everything', vodDate: '2026-11-24', imdbRating: 9 },
   { title: 'Street Fighter', vodDate: '2026-12-01', imdbRating: 6.1 },
+  { title: 'Dune: Part Three', vodDate: '2026-12-18' },
+  { title: 'Avengers: Doomsday', vodDate: '2026-12-18' },
 ];

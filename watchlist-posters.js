@@ -13,6 +13,7 @@ const WATCHLIST_POSTERS = {
   'werwulf': { tmdb: 1421903, poster: 'buBaxAHFTe9f0Xh3zR0mhCBSOPf.jpg' },
   'dune-part-three': { tmdb: 1170608, poster: 'yIAoByQ7743ZFnnBN76W99YH6h2.jpg' },
   'avengers-doomsday': { tmdb: 1003596, poster: 'sKtKn660vapCgngdjj1f3mPZbnQ.jpg' },
+  'artificial-2026': { tmdb: 1492198, poster: 'dDl69COeAOaZ0pWgTvNdkH4CbGC.jpg' },
   'violent-night-2': { tmdb: 1078446, poster: 'cIyZfwZvjeXWsikxfDdDusDnGAC.jpg' },
   'ramayana-rise-of-a-legend': { tmdb: 656908, poster: 'lgJgvYYb3Em45CgDveojRrkMuQp.jpg' },
   'a-story-of-derry': { tmdb: 1813355, poster: 'qCGWDJg1Y9qXfW1F55BNPNvOyjW.jpg' },
