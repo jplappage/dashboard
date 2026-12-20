@@ -87,17 +87,6 @@ const FILMS = [
     runtime: 132,
   },
   {
-    title: 'How to Rob a Bank',
-    year: 2026,
-    slug: 'how-to-rob-a-bank-2026',
-    imdbRating: 6.4,
-    poster: 'https://a.ltrbxd.com/resized/film-poster/1/3/1/5/2/9/3/1315293-how-to-rob-a-bank-2026-0-600-0-900-crop.jpg?v=0a5382a9dc',
-    vodDate: '2026-12-08',
-    platform: 'Digital',
-    estimated: false,
-    runtime: 122,
-  },
-  {
     title: 'I Play Rocky',
     year: 2026,
     slug: 'i-play-rocky',
@@ -373,4 +362,5 @@ const WATCHED = [
   { title: 'Street Fighter', vodDate: '2026-12-01', imdbRating: 6.1 },
   { title: 'Dune: Part Three', vodDate: '2026-12-18', imdbRating: 7.9 },
   { title: 'Avengers: Doomsday', vodDate: '2026-12-18', imdbRating: 6.9 },
+  { title: 'How to Rob a Bank', vodDate: '2026-12-08', imdbRating: 6.4 },
 ];
