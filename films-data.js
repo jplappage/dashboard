@@ -121,49 +121,6 @@ const FILMS = [
     runtime: 120,
   },
   {
-<<<<<<< HEAD
-    title: 'Dune: Part Three',
-    year: 2026,
-    slug: 'dune-part-three',
-    imdbRating: 7.9,
-    plexSlug: 'dune-part-three-2026',
-    poster: 'https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7',
-    vodDate: '2026-12-18',
-    platform: null,
-    cinema: true,
-    estimated: true,
-    note: 'Cinema release 18 Dec 2026 UK & US (Warner Bros / Legendary, IMAX) · digital TBA',
-    runtime: 151,
-  },
-  {
-    title: 'Avengers: Doomsday',
-    year: 2026,
-    slug: 'avengers-doomsday',
-    imdbRating: 6.9,
-    poster: 'https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411',
-    vodDate: '2026-12-18',
-    platform: null,
-    cinema: true,
-    estimated: true,
-    note: 'Cinema release 18 Dec 2026 UK & US (Marvel Studios / Disney) · digital TBA',
-    runtime: 152,
-  },
-  {
-    title: 'The Hunger Games: Sunrise on the Reaping',
-    year: 2026,
-    slug: 'the-hunger-games-sunrise-on-the-reaping',
-    plexSlug: 'the-hunger-games-sunrise-on-the-reaping-2026',
-    imdbRating: 7.6,
-    poster: 'https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-600-0-900-crop.jpg?v=91001efc76',
-    vodDate: '2026-12-22',
-    platform: null,
-    estimated: true,
-    note: 'Est. — cinemas 20 Nov 2026 UK & US (Lionsgate) · pre-order open · last Hunger Games hit PVOD after ~a month · WhenToStream 11/20 expects late Dec 2026, Tuesday drop',
-    runtime: 158,
-  },
-  {
-=======
->>>>>>> 58afab3 (update 20/12/2026 21:36:43.43)
     title: 'Ramayana: Rise of a Legend',
     year: 2026,
     slug: 'ramayana-rise-of-a-legend',
@@ -258,8 +215,6 @@ const FILMS = [
     platform: 'Digital',
     estimated: false,
     runtime: 115,
-<<<<<<< HEAD
-=======
   },
   {
     title: 'The Hunger Games: Sunrise on the Reaping',
@@ -273,7 +228,6 @@ const FILMS = [
     estimated: true,
     note: 'Est. — cinemas 20 Nov 2026 UK & US (Lionsgate) · pre-order open · WhenToStream 12/18 still expects PVOD late Dec 2026 · DVDsReleaseDates lists 29 Dec digital (unconfirmed) · Tuesday drop',
     runtime: 158,
->>>>>>> 58afab3 (update 20/12/2026 21:36:43.43)
   },
   {
     title: 'Wild Horse Nine',
@@ -417,6 +371,6 @@ const WATCHED = [
   { title: 'Clayface', vodDate: '2026-12-08', imdbRating: 7.5 },
   { title: 'You Can See Everything', vodDate: '2026-11-24', imdbRating: 9 },
   { title: 'Street Fighter', vodDate: '2026-12-01', imdbRating: 6.1 },
-  { title: 'Dune: Part Three', vodDate: '2026-12-18' },
-  { title: 'Avengers: Doomsday', vodDate: '2026-12-18' },
+  { title: 'Dune: Part Three', vodDate: '2026-12-18', imdbRating: 7.9 },
+  { title: 'Avengers: Doomsday', vodDate: '2026-12-18', imdbRating: 6.9 },
 ];
