@@ -3,23 +3,12 @@
 // Loaded by watchlist-dashboard.html and read by generate_ics.py.
 // During a refresh, edit THIS file only — not the HTML, not the python script.
 // (Saving this file also triggers an automatic watchlist.ics rebuild on GitHub.)
-// Last full refresh: 20 Dec 2026
+// Last full refresh: 24 Dec 2026
 // ═══════════════════════════════════════════════════════════════════════════
 
 const FILMS = [
   // Sorted by vodDate. estimated:false = confirmed · estimated:true = best-guess
   // actual date (release window + films usually drop on a Tuesday) — see note.
-  {
-    title: 'The Social Reckoning',
-    year: 2026,
-    slug: 'the-social-reckoning',
-    imdbRating: 6.7,
-    poster: 'https://a.ltrbxd.com/resized/film-poster/1/1/6/4/6/6/9/1164669-the-social-reckoning-0-600-0-900-crop.jpg?v=e880229a7f',
-    vodDate: '2026-11-24',
-    platform: 'Digital',
-    estimated: false,
-    runtime: 112,
-  },
   {
     title: 'Fjord',
     year: 2026,
@@ -54,28 +43,6 @@ const FILMS = [
     runtime: 459,
   },
   {
-    title: 'Whalefall',
-    year: 2026,
-    slug: 'whalefall',
-    imdbRating: 6.6,
-    poster: 'https://a.ltrbxd.com/resized/film-poster/1/1/3/9/8/3/4/1139834-whalefall-0-600-0-900-crop.jpg?v=e0ec86ea62',
-    vodDate: '2026-12-01',
-    platform: 'Digital',
-    estimated: false,
-    runtime: 98,
-  },
-  {
-    title: 'Klara and the Sun',
-    year: 2026,
-    slug: 'klara-and-the-sun',
-    imdbRating: 6.4,
-    poster: 'https://a.ltrbxd.com/resized/film-poster/7/7/2/2/4/2/772242-klara-and-the-sun-0-600-0-900-crop.jpg?v=96606d0ee5',
-    vodDate: '2026-12-08',
-    platform: 'Digital',
-    estimated: false,
-    runtime: 117,
-  },
-  {
     title: 'Wildwood',
     year: 2026,
     slug: 'wildwood-2026',
@@ -108,18 +75,6 @@ const FILMS = [
     platform: 'Netflix',
     estimated: false,
     runtime: 120,
-  },
-  {
-    title: 'Ramayana: Rise of a Legend',
-    year: 2026,
-    slug: 'ramayana-rise-of-a-legend',
-    imdbRating: 8.3,
-    poster: 'https://a.ltrbxd.com/resized/film-poster/5/8/2/4/6/6/582466-ramayana-rise-of-a-legend-0-600-0-900-crop.jpg?v=68491e1f52',
-    vodDate: '2026-12-22',
-    platform: null,
-    estimated: true,
-    note: 'Est. — cinemas 6 Nov 2026 UK / 5 Nov US & India (Sony Pictures Releasing outside India) + ~45-day Sony window · extended cut streams on JioHotstar in India from 17 Dec 2026 · UK digital TBA · Tuesday drop',
-    runtime: 197,
   },
   {
     title: 'Club Kid',
@@ -172,6 +127,18 @@ const FILMS = [
     runtime: 141,
   },
   {
+    title: 'The Hunger Games: Sunrise on the Reaping',
+    year: 2026,
+    slug: 'the-hunger-games-sunrise-on-the-reaping',
+    plexSlug: 'the-hunger-games-sunrise-on-the-reaping-2026',
+    imdbRating: 7.6,
+    poster: 'https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-600-0-900-crop.jpg?v=91001efc76',
+    vodDate: '2026-12-28',
+    platform: 'Digital',
+    estimated: false,
+    runtime: 158,
+  },
+  {
     title: 'Focker-in-Law',
     year: 2026,
     slug: 'focker-in-law',
@@ -205,17 +172,16 @@ const FILMS = [
     runtime: 115,
   },
   {
-    title: 'The Hunger Games: Sunrise on the Reaping',
+    title: 'Ramayana: Rise of a Legend',
     year: 2026,
-    slug: 'the-hunger-games-sunrise-on-the-reaping',
-    plexSlug: 'the-hunger-games-sunrise-on-the-reaping-2026',
-    imdbRating: 7.6,
-    poster: 'https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-600-0-900-crop.jpg?v=91001efc76',
-    vodDate: '2026-12-29',
+    slug: 'ramayana-rise-of-a-legend',
+    imdbRating: 8.3,
+    poster: 'https://a.ltrbxd.com/resized/film-poster/5/8/2/4/6/6/582466-ramayana-rise-of-a-legend-0-600-0-900-crop.jpg?v=68491e1f52',
+    vodDate: '2027-01-05',
     platform: null,
     estimated: true,
-    note: 'Est. — cinemas 20 Nov 2026 UK & US (Lionsgate) · pre-order open · WhenToStream 12/18 still expects PVOD late Dec 2026 · DVDsReleaseDates lists 29 Dec digital (unconfirmed) · Tuesday drop',
-    runtime: 158,
+    note: 'Est. — cinemas 6 Nov 2026 UK / 5 Nov US & India (Sony Pictures Releasing outside India) + ~60 days · India-only rental on JioHotstar since 17 Dec 2026 · BBFC gave it a UK digital rating 13 Dec, but no UK/US date or store announced · Tuesday drop',
+    runtime: 197,
   },
   {
     title: 'Wild Horse Nine',
@@ -226,7 +192,7 @@ const FILMS = [
     vodDate: '2027-01-05',
     platform: null,
     estimated: true,
-    note: 'Est. — cinemas 4 Nov 2026 UK / 6 Nov US (Searchlight · Martin McDonagh) + Searchlight\'s usual ~60-day window · WhenToStream 11/6 expects PVOD early Jan 2027 · Tuesday drop',
+    note: 'Est. — cinemas 4 Nov 2026 UK / 6 Nov US (Searchlight · Martin McDonagh) + Searchlight\'s usual ~60-day window · WhenToStream 12/18 expects PVOD early Jan 2027 · Tuesday drop',
     runtime: 117,
   },
   {
@@ -238,7 +204,7 @@ const FILMS = [
     vodDate: '2027-01-05',
     platform: null,
     estimated: true,
-    note: 'Est. — cinemas 4 Dec 2026 (Universal, last title on its 30-day window) · pre-order open · WhenToStream 12/4 expects PVOD early Jan 2027, Tuesday drop',
+    note: 'Est. — cinemas 4 Dec 2026 (Universal, last title on its 30-day window) · pre-order open · WhenToStream 12/18 expects PVOD early Jan 2027, Tuesday drop',
     runtime: 110,
   },
   {
@@ -250,7 +216,7 @@ const FILMS = [
     vodDate: '2027-01-12',
     platform: null,
     estimated: true,
-    note: 'Est. — cinemas 6 Nov 2026 UK & US (Toho / GKIDS) · theatrical only, no pre-order · WhenToStream 11/6 expects PVOD early/mid Jan 2027, could stay in cinemas to year end · Tuesday drop',
+    note: 'Est. — cinemas 6 Nov 2026 UK & US (Toho / GKIDS) · theatrical only, no pre-order · WhenToStream 12/18 expects PVOD early/mid Jan 2027, could stay in cinemas to year end · Tuesday drop',
     runtime: 135,
   },
   {
@@ -262,7 +228,7 @@ const FILMS = [
     vodDate: '2027-01-26',
     platform: null,
     estimated: true,
-    note: 'Est. — US limited cinemas 11 Dec 2026, nationwide 25 Dec (A24) · UK 15 Jan 2027 (Lionsgate) · WhenToStream 12/11 expects PVOD ~a month after the Christmas expansion (late Jan 2027), Tuesday drop',
+    note: 'Est. — US limited cinemas 11 Dec 2026, nationwide 25 Dec (A24) · UK 15 Jan 2027 (Lionsgate) · WhenToStream 12/18 expects PVOD ~a month after the Christmas expansion (late Jan 2027), Tuesday drop',
     runtime: 105,
   },
   {
@@ -274,7 +240,7 @@ const FILMS = [
     vodDate: '2027-01-26',
     platform: null,
     estimated: true,
-    note: 'Est. — cinemas 25 Nov 2026 (Disney Animation) + Disney\'s usual ~60-day window · no pre-order yet · WhenToStream 12/4 expects PVOD late Jan 2027, Tuesday drop',
+    note: 'Est. — cinemas 25 Nov 2026 (Disney Animation) + Disney\'s usual ~60-day window · no pre-order yet · WhenToStream 12/18 expects PVOD late Jan 2027, Tuesday drop',
     runtime: 103,
     imdbRating: 6.6,
   },
@@ -362,4 +328,7 @@ const WATCHED = [
   { title: 'Dune: Part Three', vodDate: '2026-12-18', imdbRating: 7.9 },
   { title: 'Avengers: Doomsday', vodDate: '2026-12-18', imdbRating: 6.9 },
   { title: 'How to Rob a Bank', vodDate: '2026-12-08', imdbRating: 6.4 },
+  { title: 'Whalefall', vodDate: '2026-12-01', imdbRating: 6.6 },
+  { title: 'Klara and the Sun', vodDate: '2026-12-08', imdbRating: 6.4 },
+  { title: 'The Social Reckoning', vodDate: '2026-11-24', imdbRating: 6.7 },
 ];

@@ -204,4 +204,7 @@ const COLLECTION_POSTERS = [
   { slug: "you-can-see-everything", title: "You Can See Everything", year: 2026, tmdb: 1765072, poster: "gH5580ALwx5aEVjl2gYr58RE6Af.jpg" }, // watchlist archive, watched 14 Dec 2026, 3★
   { slug: "street-fighter-2026", title: "Street Fighter", year: 2026, tmdb: 1153576, poster: "mjdWojP3rMpu83Idxp1KSa9mFKY.jpg" }, // watchlist archive, watched 15 Dec 2026, 2.5★
   { slug: "how-to-rob-a-bank-2026", title: "How to Rob a Bank", year: 2026, tmdb: 1437511, poster: "klsxdu8ubLerJxlDr631Kc3TDsF.jpg" }, // watchlist archive, marked watched by JP 20 Dec 2026
+  { slug: "whalefall", title: "Whalefall", year: 2026, tmdb: 1255833, poster: "jlmhrUgJ4oigabcysbEkfgR4QUu.jpg" }, // watchlist archive, watched 21 Dec 2026, 3★
+  { slug: "klara-and-the-sun", title: "Klara and the Sun", year: 2026, tmdb: 858035, poster: "ac41my7b3oy5YAZzRyATS7RgsSS.jpg" }, // watchlist archive, watched 23 Dec 2026, 3★
+  { slug: "the-social-reckoning", title: "The Social Reckoning", year: 2026, tmdb: 1281331, poster: "79Tk3eivIt67JRJgo8y1GQbTrOj.jpg" }, // watchlist archive, marked watched by JP 24 Dec 2026
 ];
