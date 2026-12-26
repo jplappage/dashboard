@@ -202,9 +202,8 @@ const FILMS = [
     imdbRating: 6.4,
     poster: 'https://a.ltrbxd.com/resized/film-poster/9/7/2/1/8/7/972187-violent-night-2-0-600-0-900-crop.jpg?v=0c9c48693c',
     vodDate: '2027-01-05',
-    platform: null,
-    estimated: true,
-    note: 'Est. — cinemas 4 Dec 2026 (Universal, last title on its 30-day window) · pre-order open · WhenToStream 12/18 expects PVOD early Jan 2027, Tuesday drop',
+    platform: 'Digital',
+    estimated: false,
     runtime: 110,
   },
   {
