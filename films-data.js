@@ -103,6 +103,7 @@ const FILMS = [
     title: 'Werwulf',
     year: 2026,
     slug: 'werwulf',
+    imdbRating: 7.6,
     plexSlug: 'werwulf-2026',
     poster: 'https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-600-0-900-crop.jpg?v=4e6ed23ff0',
     vodDate: '2026-12-25',
