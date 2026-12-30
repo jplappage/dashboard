@@ -181,6 +181,7 @@ For each film not already in `FAVOURITE_POSTERS` (match on slug, then on title +
 2. Queue `{ slug: "<slug>", title: "<Title>", year: <year>, tmdb: <id>, poster: "<file>.jpg" },` for Phase 4.
 Never remove a favourite because its rating dropped — JP edits favourites by hand.
 **Kept out of favourites by JP — never add these to `favourite-posters.js`, whatever the rating** (they live in `collection-posters.js`): `hans-zimmer-friends-diamond-in-the-desert`, `how-to-make-millions-before-grandma-dies`, `the-voice-of-hind-rajab` (22 Nov 2026).
+**Also never add, and never ask JP about it or list it as missing:** `stranger-things-5-the-finale` (30 Dec 2026) — it isn't in `collection-posters.js` either, and that's fine.
 List them in the Phase 3 summary as "Added to TV favourites (4.5★+): …" (or "none").
 
 **Finished shows → TV Collection (added 8 Nov 2026, JP's rule) — every refresh:**
