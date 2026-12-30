@@ -207,4 +207,7 @@ const COLLECTION_POSTERS = [
   { slug: "whalefall", title: "Whalefall", year: 2026, tmdb: 1255833, poster: "jlmhrUgJ4oigabcysbEkfgR4QUu.jpg" }, // watchlist archive, watched 21 Dec 2026, 3★
   { slug: "klara-and-the-sun", title: "Klara and the Sun", year: 2026, tmdb: 858035, poster: "ac41my7b3oy5YAZzRyATS7RgsSS.jpg" }, // watchlist archive, watched 23 Dec 2026, 3★
   { slug: "the-social-reckoning", title: "The Social Reckoning", year: 2026, tmdb: 1281331, poster: "79Tk3eivIt67JRJgo8y1GQbTrOj.jpg" }, // watchlist archive, marked watched by JP 24 Dec 2026
+  { slug: "wildwood-2026", title: "Wildwood", year: 2026, tmdb: 791523, poster: "5t8QRBpdq5SmCPKX55obifa0jdT.jpg" }, // watchlist archive, watched 29 Dec 2026, 4★
+  { slug: "club-kid", title: "Club Kid", year: 2026, tmdb: 1585239, poster: "caTy24FKCa7vwE6wgCvNKBezQVt.jpg" }, // watchlist archive, watched 27 Dec 2026, 3.5★
+  { slug: "wicker", title: "Wicker", year: 2026, tmdb: 1195803, poster: "kv7HtOVHuJ8ZhEffSAoZwfShOR3.jpg" }, // watchlist archive, watched 26 Dec 2026, 2.5★
 ];

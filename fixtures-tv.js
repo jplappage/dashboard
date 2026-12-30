@@ -7,11 +7,10 @@
 // broadcaster is known so far (exact channel not yet allocated) → shown as "(TBC)".
 // Source: live-footballontv.com (Liverpool) · Prime Video holds UK rights to
 // Nations League games not involving the home nations (France).
-// Last checked: 24 Dec 2026
+// Last checked: 30 Dec 2026
 // ═══════════════════════════════════════════════════════════════════════════
 
 const FIXTURE_TV = [
-  { date: '2026-12-26', team: 'liverpool', ko: '17:30', match: 'Hull City v Liverpool',        channel: 'Sky Sports Main Event', confirmed: true },
   { date: '2026-12-30', team: 'liverpool', ko: '20:15', match: 'Aston Villa v Liverpool',      channel: 'Sky Sports Premier League', confirmed: true },
   { date: '2027-01-05', team: 'liverpool', ko: '20:15', match: 'Sunderland v Liverpool',       channel: 'Sky Sports Premier League', confirmed: true },
   { date: '2027-01-09', team: 'liverpool', ko: '17:15', match: 'Nottingham Forest v Liverpool', channel: 'BBC One',             confirmed: true },
