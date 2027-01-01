@@ -181,7 +181,7 @@ const RETRO_FILMS = [
 ];
 
 // ── LETTERBOXD WATCHED DATA ────────────────────────────────
-// Pre-populated from zidanejp's Letterboxd diary (scraped 30 Dec 2026)
+// Pre-populated from zidanejp's Letterboxd diary (scraped 1 Jan 2027)
 const RETRO_LETTERBOXD = {
   30: "2026-11-18", // Labyrinth
   88: "2026-11-17", // Midnight in Paris

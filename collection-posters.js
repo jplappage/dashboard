@@ -210,4 +210,5 @@ const COLLECTION_POSTERS = [
   { slug: "wildwood-2026", title: "Wildwood", year: 2026, tmdb: 791523, poster: "5t8QRBpdq5SmCPKX55obifa0jdT.jpg" }, // watchlist archive, watched 29 Dec 2026, 4★
   { slug: "club-kid", title: "Club Kid", year: 2026, tmdb: 1585239, poster: "caTy24FKCa7vwE6wgCvNKBezQVt.jpg" }, // watchlist archive, watched 27 Dec 2026, 3.5★
   { slug: "wicker", title: "Wicker", year: 2026, tmdb: 1195803, poster: "kv7HtOVHuJ8ZhEffSAoZwfShOR3.jpg" }, // watchlist archive, watched 26 Dec 2026, 2.5★
+  { slug: "focker-in-law", title: "Focker-in-Law", year: 2026, tmdb: 1400336, poster: "lPjpY0OpOfrfbj2nmR1Td6EpvvO.jpg" }, // watchlist archive, watched 31 Dec 2026, 3.5★
 ];
